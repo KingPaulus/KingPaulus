@@ -1,15 +1,9 @@
 <div align="center">
-<img 
-        src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=12C1DD&center=true&multiline=true&width=435&lines=Hello+there%2C+I'm+King+Paulus" alt="Typing SVG" 
-    />
-<h3>A passionate full stack developer</h3>
-  </div>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=12C1DD&center=true&multiline=true&width=435&lines=Hello+there%2C+I'm+King+Paulus" alt="Typing SVG" />
+        <h3>A passionate full stack developer</h3>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kingpaulus&label=Profile%20views&color=0e75b6&style=flat" alt="kingpaulus" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kingpaulus" alt="kingpaulus" /></a> </p>
-
-- 🔭 I’m currently working on a few Java Projekts like, [Card Game](https://github.com/KingPaulus/Kartenspiel)
+- 🔭 I’m currently working on a few Java Projekts like, [PubSec Fitness Drive]([https://github.com/KingPaulus/Kartenspiel](https://github.com/KingPaulus/PubSec-Fitness-Drive))
 
 - 🌱 I’m currently learning **stenciljs**
 
