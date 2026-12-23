@@ -3,7 +3,7 @@
         <h3>A passionate full stack developer</h3>
 </div>
 
-- 🔭 I’m currently working on a few Java Projekts like, [PubSec Fitness Drive]([https://github.com/KingPaulus/Kartenspiel](https://github.com/KingPaulus/PubSec-Fitness-Drive))
+- 🔭 I’m currently working on a few Java Projekts like, [PubSec Fitness Drive](https://github.com/KingPaulus/PubSec-Fitness-Drive)
 
 - 🌱 I’m currently learning **stenciljs**
 
